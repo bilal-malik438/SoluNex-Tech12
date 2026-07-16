@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Solunex Tech | Web Development, SEO & Digital Marketing Agency</title>
+<link rel="icon" type="image/png" href="assets/favicon.png"/>
+<meta content="Solunex Tech builds Shopify stores, WordPress sites, and custom websites, and runs SEO and ad campaigns that help businesses grow online. Serving clients worldwide." name="description"/>
+<link rel="canonical" href="https://www.solunextech.com/"/>
+<!-- Open Graph -->
+<meta property="og:title" content="Solunex Tech | Web Development, SEO & Digital Marketing Agency"/>
+<meta property="og:description" content="Solunex Tech builds Shopify stores, WordPress sites, and custom websites, and runs SEO and ad campaigns that help businesses grow online. Serving clients worldwide."/>
+<meta property="og:url" content="https://www.solunextech.com/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://www.solunextech.com/assets/og-image.jpg"/>
+<meta property="og:site_name" content="Solunex Tech"/>
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Solunex Tech | Web Development, SEO & Digital Marketing Agency"/>
+<meta name="twitter:description" content="Solunex Tech builds Shopify stores, WordPress sites, and custom websites, and runs SEO and ad campaigns that help businesses grow online. Serving clients worldwide."/>
+<meta name="twitter:image" content="https://www.solunextech.com/assets/og-image.jpg"/>
+<!-- Analytics Placeholders (add your tracking IDs when ready) -->
+<!-- Google Analytics 4: Add your GA4 Tracking ID here -->
+<!-- Meta Pixel: Add your Facebook Pixel ID here -->
+<!-- Google Tag Manager: Add your GTM Container ID here -->
+
+<!-- Organization Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Solunex Tech",
+  "url": "https://www.solunextech.com/",
+  "logo": "https://www.solunextech.com/assets/logo-icon.png",
+  "email": "solunextech@gmail.com",
+  "telephone": "+44 7404 833584",
+  "sameAs": [
+    "https://www.instagram.com/solunextech",
+    "https://www.facebook.com/share/1GXSnbr6CF/",
+    "https://www.tiktok.com/@solunextech.com"
+  ]
+}
+</script>
+
+<!-- LocalBusiness Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Solunex Tech",
+  "image": "https://www.solunextech.com/assets/logo-icon.png",
+  "url": "https://www.solunextech.com/",
+  "email": "solunextech@gmail.com",
+  "telephone": "+44 7404 833584",
+  "priceRange": "$$",
+  "areaServed": "Worldwide",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "GB"
+  }
+}
+</script>
+<!-- Design System Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0&amp;display=swap" rel="stylesheet"/>
+<style>
+/* Critical above-the-fold CSS (renders before Tailwind CDN compiles) */
+body{margin:0;font-family:'Manrope',system-ui,-apple-system,sans-serif;background:#faf9fe;color:#1a1c1f}
+header{background:rgba(250,249,254,0.8)}
+h1,h2,h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+</style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f4f3f8",
+                        "on-tertiary-fixed-variant": "#6c3a0d",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e3e2e7",
+                        "on-background": "#1a1c1f",
+                        "tertiary": "#391900",
+                        "on-tertiary-fixed": "#301400",
+                        "on-secondary-container": "#5e6367",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#dad9de",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "accent-soft": "#E1E8F0",
+                        "on-primary-fixed-variant": "#254778",
+                        "surface-variant": "#e3e2e7",
+                        "on-primary-fixed": "#001b3e",
+                        "on-secondary-fixed-variant": "#43474b",
+                        "secondary-fixed": "#dfe3e7",
+                        "on-tertiary-container": "#d5915e",
+                        "surface-tint": "#3f5f92",
+                        "surface-container": "#eeedf2",
+                        "on-surface-variant": "#43474f",
+                        "tertiary-container": "#592b00",
+                        "background": "#faf9fe",
+                        "surface": "#faf9fe",
+                        "tertiary-fixed-dim": "#ffb782",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#c4c6d0",
+                        "primary": "#123768",
+                        "surface-light": "#FFFFFF",
+                        "surface-bright": "#faf9fe",
+                        "on-primary": "#ffffff",
+                        "outline": "#747780",
+                        "inverse-on-surface": "#f1f0f5",
+                        "secondary": "#5a5f62",
+                        "primary-fixed": "#d6e3ff",
+                        "inverse-surface": "#2f3034",
+                        "inverse-primary": "#aac7ff",
+                        "primary-container": "#123768",
+                        "primary-fixed-dim": "#aac7ff",
+                        "on-surface": "#1a1c1f",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#e8e7ec",
+                        "surface-dark": "#123768",
+                        "on-secondary-fixed": "#171c1f",
+                        "tertiary-fixed": "#ffdcc5",
+                        "secondary-fixed-dim": "#c3c7cb",
+                        "secondary-container": "#dce0e4",
+                        "on-primary-container": "#82a1d9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-padding-v": "120px",
+                        "gutter": "32px",
+                        "container-max": "1280px",
+                        "margin-side": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Plus Jakarta Sans"],
+                        "body-lg": ["Manrope"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-md": ["Manrope"],
+                        "button": ["Plus Jakarta Sans"],
+                        "headline-xl-mobile": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "button": ["16px", {"lineHeight": "1.0", "fontWeight": "600"}],
+                        "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        
+        /* Custom micro-interactions */
+        .hover-lift {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 33, 73, 0.08);
+        }
+
+        .glass-nav {
+            background: rgba(250, 249, 254, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .animate-count {
+            transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+        }
+
+        .stats-wave {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23faf9fe' fill-opacity='1' d='M0,160L48,176C96,192,192,224,288,229.3C384,235,480,213,576,181.3C672,149,768,107,864,101.3C960,96,1056,128,1152,144C1248,160,1344,160,1392,160L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E");
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        #hero-globe-canvas, #footer-globe-canvas {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        #hero-globe-canvas canvas, #footer-globe-canvas canvas {
+            display: block;
+            width: 100% !important;
+            height: 100% !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 w-full z-[100] h-[72px] md:h-[80px] glass-nav border-b border-outline-variant/30 flex items-center">
+<div class="max-w-container-max mx-auto w-full px-margin-side flex justify-between items-center gap-2">
+<a href="index.html" class="flex items-center gap-2 sm:gap-3 min-w-0 shrink">
+<img src="assets/logo-icon.png" alt="Solunex Tech logo" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover flex-shrink-0 ring-1 ring-primary/10"/>
+<span class="text-primary font-bold text-base sm:text-xl md:text-2xl whitespace-nowrap leading-none tracking-tight">Solunex Tech</span>
+</a>
+<nav class="hidden md:flex items-center gap-10">
+<a class="font-button text-button text-primary font-bold border-b-2 border-primary transition-all" href="index.html">Home</a>
+<a class="font-button text-button text-on-surface-variant hover:text-primary transition-colors" href="services.html">Services</a>
+<a class="font-button text-button text-on-surface-variant hover:text-primary transition-colors" href="about.html">About</a>
+<a class="font-button text-button text-on-surface-variant hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+<a class="font-button text-button text-on-surface-variant hover:text-primary transition-colors" href="process.html">Process</a>
+<a class="font-button text-button text-on-surface-variant hover:text-primary transition-colors" href="blog.html">Blog</a>
+<a class="font-button text-button text-on-surface-variant hover:text-primary transition-colors" href="faq.html">FAQ</a>
+</nav>
+<div class="flex items-center gap-2 sm:gap-4 flex-shrink-0">
+<button id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" class="md:hidden flex flex-col items-center justify-center gap-[5px] w-10 h-10 rounded-lg hover:bg-primary/5 transition-colors flex-shrink-0">
+<span class="block w-5 h-[2px] bg-primary rounded-full transition-all" id="ham-line-1"></span>
+<span class="block w-5 h-[2px] bg-primary rounded-full transition-all" id="ham-line-2"></span>
+<span class="block w-5 h-[2px] bg-primary rounded-full transition-all" id="ham-line-3"></span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu Panel -->
+<div id="mobile-menu-panel" class="md:hidden fixed top-[72px] left-0 w-full bg-surface-light border-b border-outline-variant/30 shadow-xl overflow-hidden max-h-0 opacity-0 transition-all duration-300 z-[99]">
+<nav class="flex flex-col gap-1 p-4">
+<a class="block px-6 py-3 font-button text-button text-primary font-bold bg-primary/5 rounded-lg" href="index.html">Home</a>
+<a class="block px-6 py-3 font-button text-button text-on-surface-variant hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" href="services.html">Services</a>
+<a class="block px-6 py-3 font-button text-button text-on-surface-variant hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" href="about.html">About</a>
+<a class="block px-6 py-3 font-button text-button text-on-surface-variant hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" href="portfolio.html">Portfolio</a>
+<a class="block px-6 py-3 font-button text-button text-on-surface-variant hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" href="process.html">Process</a>
+<a class="block px-6 py-3 font-button text-button text-on-surface-variant hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" href="blog.html">Blog</a>
+<a class="block px-6 py-3 font-button text-button text-on-surface-variant hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" href="faq.html">FAQ</a>
+</nav>
+</div>
+</header>
+<script>
+(function () {
+    const btn = document.getElementById('mobile-menu-btn');
+    const panel = document.getElementById('mobile-menu-panel');
+    if (!btn || !panel) return;
+    let open = false;
+    function setOpen(v) {
+        open = v;
+        btn.setAttribute('aria-expanded', String(open));
+        if (open) {
+            panel.style.maxHeight = '70vh';
+            panel.style.opacity = '1';
+            panel.style.overflowY = 'auto';
+        } else {
+            panel.style.maxHeight = '0px';
+            panel.style.opacity = '0';
+        }
+        document.getElementById('ham-line-1').style.transform = open ? 'translateY(7px) rotate(45deg)' : 'none';
+        document.getElementById('ham-line-2').style.opacity = open ? '0' : '1';
+        document.getElementById('ham-line-3').style.transform = open ? 'translateY(-7px) rotate(-45deg)' : 'none';
+    }
+    btn.addEventListener('click', () => setOpen(!open));
+    panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+    window.addEventListener('resize', () => { if (window.innerWidth >= 768) setOpen(false); });
+})();
+</script>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[72vh] sm:min-h-[80vh] md:min-h-[90vh] bg-primary-container flex items-center pt-[72px] md:pt-[80px] pb-16 md:pb-0 overflow-hidden" style="background:linear-gradient(180deg, #060b1a 0%, #0a1633 30%, #123a72 70%, #1b4d94 100%);">
+<!-- Particle Network Animation -->
+<div id="hero-globe-canvas"><canvas id="heroNetworkCanvas"></canvas></div>
+<!-- Vignette so the sphere never fights with the text for attention -->
+<div class="absolute inset-0 z-[5] pointer-events-none" style="background:radial-gradient(ellipse 80% 60% at 50% 40%, rgba(6,11,26,0.55) 0%, rgba(6,11,26,0.15) 55%, rgba(6,11,26,0) 75%);"></div>
+
+<div class="relative z-10 max-w-container-max mx-auto px-margin-side text-center">
+<div class="flex flex-col items-center max-w-4xl mx-auto">
+<span class="font-label-caps text-label-caps text-on-primary-container uppercase tracking-widest mb-5 block bg-on-primary-container/10 py-2 px-6 rounded-full border border-on-primary-container/20">
+                        Serving Clients Worldwide
+                    </span>
+<h1 class="font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-primary mb-6 leading-tight">
+                        Solution Next Technology - <br class="hidden md:block"/>
+<span class="text-on-primary-container">Your Digital Growth Partner</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-primary-container/90 mb-8 max-w-2xl">
+                        SoluNex Tech helps businesses grow through premium websites, digital marketing and scalable digital solutions designed to generate measurable results.
+                    </p>
+<div class="flex justify-center">
+<a href="contact.html" class="bg-surface-light text-primary px-10 py-4 rounded-full font-button text-button shadow-xl hover:scale-105 transition-transform inline-block">
+                            Get a Quote
+                        </a>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="hidden sm:flex absolute bottom-10 left-1/2 -translate-x-1/2 flex-col items-center gap-2 opacity-60 z-10">
+<div class="w-[2px] h-12 bg-gradient-to-b from-on-primary-container to-transparent rounded-full animate-bounce"></div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="bg-surface-light py-14 md:py-section-padding-v relative z-20" id="services">
+<div class="max-w-container-max mx-auto px-margin-side">
+<div class="text-center mb-10 md:mb-20">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Our Services</h2>
+<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">
+                        A quick look at what we do — explore our full range of thirteen services, from web development to paid ads.
+                    </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+<a href="services.html#web-development" class="bg-surface rounded-xl p-6 border border-outline-variant/30 hover-lift text-center flex flex-col items-center group">
+<div class="w-14 h-14 bg-primary-fixed/30 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-on-primary transition-colors"><span class="material-symbols-outlined text-2xl">code</span></div>
+<p class="font-button text-sm text-primary">Custom Coded Websites</p>
+</a>
+
+<a href="services.html#web-development" class="bg-surface rounded-xl p-6 border border-outline-variant/30 hover-lift text-center flex flex-col items-center group">
+<div class="w-14 h-14 bg-primary-fixed/30 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-on-primary transition-colors"><span class="material-symbols-outlined text-2xl">storefront</span></div>
+<p class="font-button text-sm text-primary">Shopify Store Development</p>
+</a>
+
+<a href="services.html#digital-marketing" class="bg-surface rounded-xl p-6 border border-outline-variant/30 hover-lift text-center flex flex-col items-center group">
+<div class="w-14 h-14 bg-primary-fixed/30 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-on-primary transition-colors"><span class="material-symbols-outlined text-2xl">query_stats</span></div>
+<p class="font-button text-sm text-primary">SEO Optimization</p>
+</a>
+
+<a href="services.html#digital-marketing" class="bg-surface rounded-xl p-6 border border-outline-variant/30 hover-lift text-center flex flex-col items-center group">
+<div class="w-14 h-14 bg-primary-fixed/30 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-on-primary transition-colors"><span class="material-symbols-outlined text-2xl">ads_click</span></div>
+<p class="font-button text-sm text-primary">Google Ads Management</p>
+</a>
+
+</div>
+</div>
+<div class="text-center mt-14">
+<a href="services.html" class="inline-flex items-center gap-2 border border-primary text-primary px-10 py-4 rounded-full font-button text-button hover:bg-primary hover:text-on-primary transition-all">
+    View All Services
+    <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Business Growth Section -->
+<section class="bg-surface py-14 md:py-section-padding-v overflow-hidden" id="about">
+<div class="max-w-container-max mx-auto px-margin-side">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">How We Help Your Business Grow</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 leading-relaxed">
+                            At Solunex Tech, we focus on the growth and success of your business — turning every obstacle into a chance for progress, with real support at every step.
+                        </p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-4 text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Professional Development
+                            </li>
+<li class="flex items-center gap-4 text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                SEO Focused
+                            </li>
+<li class="flex items-center gap-4 text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Conversion Driven
+                            </li>
+</ul>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/5 rounded-[40px] rotate-3 group-hover:rotate-1 transition-transform duration-500"></div>
+<img class="relative z-10 w-full rounded-[32px] shadow-2xl" data-alt="A premium 3D isometric business illustration featuring a clean, minimalist professional workspace. A stylized character is interacting with digital interfaces representing data analytics and strategic growth. The aesthetic is clean, modern, and corporate, using the brand's primary blue and white color palette with soft lighting and expansive white space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc-jzth2ksi2710-xcfBoZjlcBP7VwlR7IR89ssvApFNme18rfAPVBvSLw-acWRDD38xpbrdFH4X-taobRrstFc3_tS_48B8VGPxrovb_KnuVSskoMQh48eaDC4RPLJyMNz0VWohSmV3PHPXSpotgehkXwfaQyV5JN-iGY0GKxSSss7XYL1F1DoiRi2pMv4-WR7GY5rY2fQ_H8xcDEZI56xWW_eVC5eQjYoLvU-1vJjDkeE1KPrw67kw" loading="lazy"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Statistics Section -->
+<section class="relative bg-primary py-16 md:py-24 text-on-primary overflow-hidden">
+<div class="stats-wave opacity-10"></div>
+<div class="max-w-container-max mx-auto px-margin-side relative z-10">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter text-center">
+<div>
+<div class="font-headline-xl text-[48px] md:text-[64px] mb-2" data-target="150">0</div>
+<p class="font-label-caps text-label-caps opacity-80 uppercase">Happy Clients</p>
+</div>
+<div>
+<div class="font-headline-xl text-[48px] md:text-[64px] mb-2" data-target="500">0</div>
+<p class="font-label-caps text-label-caps opacity-80 uppercase">Projects Delivered</p>
+</div>
+<div>
+<div class="font-headline-xl text-[48px] md:text-[64px] mb-2" data-target="98">0</div>
+<p class="font-label-caps text-label-caps opacity-80 uppercase">Client Satisfaction %</p>
+</div>
+<div>
+<div class="font-headline-xl text-[48px] md:text-[64px] mb-2" data-target="4">0</div>
+<p class="font-label-caps text-label-caps opacity-80 uppercase">Years of Experience</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us Section (merged, no heavy illustration for a faster/shorter page) -->
+<section class="bg-surface py-14 md:py-section-padding-v">
+<div class="max-w-container-max mx-auto px-margin-side">
+<div class="text-center mb-14 max-w-2xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Why Choose Us</h2>
+<p class="font-body-md text-on-surface-variant">No jargon, no disappearing after launch — just clear work, fair pricing, and a team that sticks around.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="bg-surface-light p-8 rounded-xl border border-outline-variant/30 shadow-sm text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-3 inline-block">assignment_turned_in</span>
+<h4 class="font-headline-md text-[20px] text-primary mb-2">Experience</h4>
+<p class="text-on-surface-variant text-sm">Real commitment and enthusiasm behind every project.</p>
+</div>
+<div class="bg-surface-light p-8 rounded-xl border border-outline-variant/30 shadow-sm text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-3 inline-block">receipt_long</span>
+<h4 class="font-headline-md text-[20px] text-primary mb-2">Transparent Pricing</h4>
+<p class="text-on-surface-variant text-sm">You know the cost upfront — no surprise invoices later.</p>
+</div>
+<div class="bg-surface-light p-8 rounded-xl border border-outline-variant/30 shadow-sm text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-3 inline-block">forum</span>
+<h4 class="font-headline-md text-[20px] text-primary mb-2">Direct Communication</h4>
+<p class="text-on-surface-variant text-sm">You talk to the people doing the work, not account managers.</p>
+</div>
+<div class="bg-surface-light p-8 rounded-xl border border-outline-variant/30 shadow-sm text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-3 inline-block">schedule</span>
+<h4 class="font-headline-md text-[20px] text-primary mb-2">On-Time Delivery</h4>
+<p class="text-on-surface-variant text-sm">Deadlines met, so progress shows up exactly when it matters.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Testimonials Slider -->
+<section class="bg-surface-container-low py-14 md:py-section-padding-v overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-side">
+<div class="text-center mb-10 md:mb-16">
+<svg class="mx-auto w-12 h-12 text-primary opacity-20" viewBox="0 0 24 24" fill="currentColor">
+<path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+</svg>
+</div>
+<div class="relative max-w-4xl mx-auto h-[480px] sm:h-[400px] md:h-[300px]" id="testimonial-container">
+
+<div class="testimonial-item absolute inset-0 transition-all duration-700 text-center flex flex-col items-center">
+<div class="flex gap-1 mb-6 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary italic mb-8 leading-snug max-w-3xl">
+                            We'd worked with two other agencies before this and neither got it right. Solunex actually listened, fixed the checkout issues we'd been dealing with for months, and our orders picked up within weeks.
+                        </p>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-primary-fixed-dim flex items-center justify-center text-on-primary font-bold text-sm">AR</div>
+<div class="text-left">
+<p class="font-bold text-primary">Ahmed Raza</p>
+<p class="text-on-surface-variant text-sm">CEO, Zefiro Pakistan</p>
+</div>
+</div>
+</div>
+
+<div class="testimonial-item absolute inset-0 transition-all duration-700 text-center flex flex-col items-center">
+<div class="flex gap-1 mb-6 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary italic mb-8 leading-snug max-w-3xl">
+                            I was skeptical about SEO promises after getting burned before. Within a few weeks we started showing up on the first page for terms we'd been stuck on for a year. They also just reply when you message them, which shouldn't feel rare but does.
+                        </p>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-primary-fixed-dim flex items-center justify-center text-on-primary font-bold text-sm">SK</div>
+<div class="text-left">
+<p class="font-bold text-primary">Sara Khan</p>
+<p class="text-on-surface-variant text-sm">Founder, Drenched Active</p>
+</div>
+</div>
+</div>
+
+<div class="testimonial-item absolute inset-0 transition-all duration-700 text-center flex flex-col items-center">
+<div class="flex gap-1 mb-6 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary italic mb-8 leading-snug max-w-3xl">
+                            Honestly didn't expect much from another ads pitch, but the targeting they set up actually worked. We sold through inventory faster than we could restock, which is a good problem to have.
+                        </p>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-primary-fixed-dim flex items-center justify-center text-on-primary font-bold text-sm">UT</div>
+<div class="text-left">
+<p class="font-bold text-primary">Usman Tariq</p>
+<p class="text-on-surface-variant text-sm">E-Commerce Business Owner</p>
+</div>
+</div>
+</div>
+
+<div class="testimonial-item absolute inset-0 transition-all duration-700 text-center flex flex-col items-center">
+<div class="flex gap-1 mb-6 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary italic mb-8 leading-snug max-w-3xl">
+                            I don't know much about websites and was dreading the whole process. They kept it simple, explained things without the jargon, and the site was ready faster than I expected.
+                        </p>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-primary-fixed-dim flex items-center justify-center text-on-primary font-bold text-sm">FM</div>
+<div class="text-left">
+<p class="font-bold text-primary">Fatima Malik</p>
+<p class="text-on-surface-variant text-sm">Restaurant Owner, Lahore</p>
+</div>
+</div>
+</div>
+
+<div class="testimonial-item absolute inset-0 transition-all duration-700 text-center flex flex-col items-center">
+<div class="flex gap-1 mb-6 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary italic mb-8 leading-snug max-w-3xl">
+                            Our Google listing was a mess before this, wrong hours, no reviews showing properly. They fixed it in about a week and we started getting walk-ins mentioning they found us on Maps.
+                        </p>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-primary-fixed-dim flex items-center justify-center text-on-primary font-bold text-sm">HS</div>
+<div class="text-left">
+<p class="font-bold text-primary">Hassan Sheikh</p>
+<p class="text-on-surface-variant text-sm">Clinic Owner, Karachi</p>
+</div>
+</div>
+</div>
+
+</div>
+<div class="flex justify-center gap-3 mt-10" id="testimonial-dots"></div>
+<div class="flex justify-center gap-4 mt-6">
+<button class="w-12 h-12 rounded-full border border-primary/20 flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" id="testimonial-prev">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-primary/20 flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" id="testimonial-next">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="bg-primary py-16 md:py-24 text-center overflow-hidden relative">
+
+<div class="max-w-container-max mx-auto px-margin-side relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-on-primary mb-8">Ready to Grow Your Business?</h2>
+<p class="font-body-lg text-body-lg text-on-primary/80 mb-12 max-w-2xl mx-auto">
+                    Let's collaborate on your next digital breakthrough. Our expert team is ready to scale your vision.
+                </p>
+<a href="contact.html" class="bg-surface-light text-primary px-12 py-5 rounded-full font-button text-button shadow-2xl hover:scale-105 transition-transform inline-block">
+                    Get a Quote
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="relative bg-primary text-on-primary py-14 md:py-section-padding-v border-t border-on-primary/10 overflow-hidden">
+<!-- Particle Network Animation (Footer) -->
+<div id="footer-globe-canvas"><canvas id="footerNetworkCanvas"></canvas></div>
+
+<div class="relative z-10 max-w-container-max mx-auto px-margin-side">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-20">
+<div class="md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<img src="assets/logo-icon.png" alt="Solunex Tech logo" class="w-10 h-10 rounded-full object-cover"/>
+<span class="text-headline-md font-headline-md font-bold">Solunex Tech</span>
+</div>
+<p class="text-on-primary-container text-sm leading-relaxed mb-8">
+                        Pioneering next-generation digital solutions for the global enterprise landscape. Authority, Innovation, Growth.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-on-primary/5 flex items-center justify-center hover:bg-on-primary/20 transition-all" href="https://www.instagram.com/solunextech" target="_blank" rel="noopener" aria-label="Solunex Tech on Instagram">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.256 1.216.6 1.772 1.153.55.55.897 1.11 1.153 1.772.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772c-.55.55-1.112.897-1.772 1.153-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 1.802c-2.67 0-2.987.01-4.04.059-.976.045-1.505.207-1.858.344-.466.181-.8.398-1.15.748-.35.35-.566.684-.748 1.15-.137.353-.3.882-.344 1.858-.048 1.053-.058 1.37-.058 4.04 0 2.67.01 2.987.058 4.04.045.976.207 1.505.344 1.858.182.466.399.8.748 1.15.35.35.684.566 1.15.748.353.137.882.3 1.858.344 1.053.048 1.37.058 4.04.058 2.67 0 2.987-.01 4.04-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.684.748-1.15.137-.353.3-.882.344-1.858.048-1.053.058-1.37.058-4.04 0-2.67-.01-2.987-.058-4.04-.045-.976-.207-1.505-.344-1.858a3.09 3.09 0 0 0-.748-1.15 3.09 3.09 0 0 0-1.15-.748c-.353-.137-.882-.3-1.858-.344-1.053-.048-1.37-.058-4.04-.058zM12 6.865a5.135 5.135 0 1 1 0 10.27 5.135 5.135 0 0 1 0-10.27zm0 1.802a3.333 3.333 0 1 0 0 6.666 3.333 3.333 0 0 0 0-6.666zm5.338-2.006a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-on-primary/5 flex items-center justify-center hover:bg-on-primary/20 transition-all" href="https://www.facebook.com/share/1GXSnbr6CF/" target="_blank" rel="noopener" aria-label="Solunex Tech on Facebook">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-on-primary/5 flex items-center justify-center hover:bg-on-primary/20 transition-all" href="https://www.tiktok.com/@solunextech.com" target="_blank" rel="noopener" aria-label="Solunex Tech on TikTok">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-label-caps text-label-caps mb-8 opacity-60">Company</h5>
+<ul class="space-y-4">
+<li><a class="hover:text-surface-tint transition-colors" href="about.html">About Us</a></li>
+<li><a class="hover:text-surface-tint transition-colors" href="services.html">Services</a></li>
+<li><a class="hover:text-surface-tint transition-colors" href="portfolio.html">Portfolio</a></li>
+<li><a class="hover:text-surface-tint transition-colors" href="contact.html">Contact</a></li>
+<li><a class="hover:text-surface-tint transition-colors" href="faq.html">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-caps text-label-caps mb-8 opacity-60">Legal</h5>
+<ul class="space-y-4">
+<li><a class="hover:text-surface-tint transition-colors" href="privacy-policy.html">Privacy Policy</a></li>
+<li><a class="hover:text-surface-tint transition-colors" href="terms.html">Terms of Service</a></li>
+<li><a class="hover:text-surface-tint transition-colors" href="accessibility.html">Accessibility</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-caps text-label-caps mb-8 opacity-60">Contact</h5>
+<p class="text-on-primary-container text-sm mb-4">solunextech@gmail.com</p>
+<p class="text-on-primary-container text-sm">+44 7404 833584</p>
+<p class="text-on-primary-container text-sm mt-6">Serving Clients Worldwide<br/>Based in the United Kingdom</p>
+</div>
+</div>
+<div class="pt-10 border-t border-on-primary/10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-on-primary-container text-sm font-label-caps">© 2026 Solunex Tech. All rights reserved.</p>
+<div class="flex gap-8 text-on-primary-container text-xs">
+<a class="hover:text-on-primary" href="sitemap.xml">Sitemap</a>
+<a class="hover:text-on-primary" href="accessibility.html">Accessibility</a>
+<a class="hover:text-on-primary" href="privacy-policy.html#cookies">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Counter Animation
+        function animateValue(obj, start, end, duration) {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                const value = Math.floor(progress * (end - start) + start);
+                obj.innerHTML = value + (obj.dataset.target === "98" ? "%" : "+");
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = parseInt(entry.target.dataset.target);
+                    animateValue(entry.target, 0, target, 2000);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('[data-target]').forEach(counter => {
+            observer.observe(counter);
+        });
+
+        // Testimonial Slider: auto-rotate, pause on hover, swipe on mobile
+        (function () {
+            const container = document.getElementById('testimonial-container');
+            const items = container.querySelectorAll('.testimonial-item');
+            const dotsWrap = document.getElementById('testimonial-dots');
+            const prevBtn = document.getElementById('testimonial-prev');
+            const nextBtn = document.getElementById('testimonial-next');
+            let current = 0;
+            let autoTimer = null;
+            const intervalMs = 6000;
+
+            items.forEach((_, i) => {
+                const dot = document.createElement('button');
+                dot.className = 'h-2.5 rounded-full transition-all ' + (i === 0 ? 'bg-primary w-8' : 'bg-primary/20 w-2.5');
+                dot.addEventListener('click', () => { goTo(i); resetTimer(); });
+                dotsWrap.appendChild(dot);
+            });
+            const dots = dotsWrap.querySelectorAll('button');
+
+            function render() {
+                items.forEach((item, i) => {
+                    if (i === current) {
+                        item.style.opacity = '1';
+                        item.style.transform = 'translateX(0)';
+                        item.style.zIndex = '10';
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = i < current ? 'translateX(-24px)' : 'translateX(24px)';
+                        item.style.zIndex = '0';
+                    }
+                });
+                dots.forEach((dot, i) => {
+                    dot.className = 'h-2.5 rounded-full transition-all ' + (i === current ? 'bg-primary w-8' : 'bg-primary/20 w-2.5');
+                });
+            }
+
+            function goTo(i) {
+                current = (i + items.length) % items.length;
+                render();
+            }
+
+            function next() { goTo(current + 1); }
+            function prev() { goTo(current - 1); }
+
+            function resetTimer() {
+                clearInterval(autoTimer);
+                autoTimer = setInterval(next, intervalMs);
+            }
+
+            nextBtn.addEventListener('click', () => { next(); resetTimer(); });
+            prevBtn.addEventListener('click', () => { prev(); resetTimer(); });
+
+            container.addEventListener('mouseenter', () => clearInterval(autoTimer));
+            container.addEventListener('mouseleave', resetTimer);
+
+            let touchStartX = 0;
+            container.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+            container.addEventListener('touchend', (e) => {
+                const touchEndX = e.changedTouches[0].screenX;
+                const diff = touchEndX - touchStartX;
+                if (Math.abs(diff) > 50) {
+                    if (diff < 0) next(); else prev();
+                    resetTimer();
+                }
+            }, { passive: true });
+
+            render();
+            resetTimer();
+        })();
+
+        // ============================================
+        // Full-Hero 3D Network Field
+        // Particles spread across the ENTIRE section (not a contained ball),
+        // each drifting with its own slow organic bounce in 3D (x/y/z),
+        // with true perspective depth, and a springy "push away" reaction
+        // when the mouse (or a finger, on touch devices) gets close.
+        // ============================================
+        function createNetworkField3D(canvasId, opts) {
+            const canvas = document.getElementById(canvasId);
+            if (!canvas) return;
+            const wrap = canvas.parentElement;
+            const ctx = canvas.getContext('2d');
+
+            const settings = Object.assign({
+                density: 9000,            // one particle per this many px² of section area
+                minParticles: 60,
+                maxParticles: 220,
+                connectDistance: 130,     // max on-screen distance (px) to draw a connecting line
+                depthRange: 260,          // z spread, gives the parallax/3D feel
+                focalLength: 600,
+                bounceAmount: 9,          // px amplitude of each particle's own slow bob
+                bounceSpeedMin: 0.15,
+                bounceSpeedMax: 0.35,
+                dotColor: '190, 225, 255',
+                lineColor: '120, 195, 255',
+                dotOpacityMax: 1,
+                lineOpacityMax: 0.4,
+                mouseRadius: 150,         // px radius of influence around the pointer/finger
+                mouseStrength: 60,        // max px a particle gets pushed away
+                easeFactor: 0.07          // spring smoothness (lower = softer/slower bounce)
+            }, opts || {});
+
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+            let width, height, particles = [];
+            let pointerX = null, pointerY = null;
+            let lastTime = null;
+
+            function resize() {
+                width = wrap.clientWidth;
+                height = wrap.clientHeight;
+                canvas.width = width * dpr;
+                canvas.height = height * dpr;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                initParticles();
+            }
+
+            function initParticles() {
+                const area = width * height;
+                let count = Math.round(area / settings.density);
+                count = Math.max(settings.minParticles, Math.min(settings.maxParticles, count));
+                particles = [];
+                for (let i = 0; i < count; i++) {
+                    particles.push({
+                        bx: Math.random() * width,
+                        by: Math.random() * height,
+                        bz: (Math.random() - 0.5) * settings.depthRange,
+                        phaseX: Math.random() * Math.PI * 2,
+                        phaseY: Math.random() * Math.PI * 2,
+                        phaseZ: Math.random() * Math.PI * 2,
+                        speed: settings.bounceSpeedMin + Math.random() * (settings.bounceSpeedMax - settings.bounceSpeedMin),
+                        ampScale: 0.6 + Math.random() * 0.8,
+                        pushX: 0,
+                        pushY: 0
+                    });
+                }
+            }
+
+            function pointFromEvent(e) {
+                const rect = canvas.getBoundingClientRect();
+                const t = e.touches && e.touches[0];
+                const clientX = t ? t.clientX : e.clientX;
+                const clientY = t ? t.clientY : e.clientY;
+                return { x: clientX - rect.left, y: clientY - rect.top };
+            }
+
+            // Listen at the window level (the canvas itself stays pointer-events:none
+            // so it never blocks clicks on buttons/links sitting on top of it).
+            function onMove(e) {
+                const p = pointFromEvent(e);
+                pointerX = p.x;
+                pointerY = p.y;
+            }
+            function onLeave() { pointerX = null; pointerY = null; }
+
+            window.addEventListener('mousemove', onMove, { passive: true });
+            document.addEventListener('mouseleave', onLeave);
+            window.addEventListener('touchmove', onMove, { passive: true });
+            window.addEventListener('touchend', onLeave, { passive: true });
+
+            function draw(time) {
+                if (lastTime === null) lastTime = time;
+                lastTime = time;
+                const t = time / 1000;
+
+                ctx.clearRect(0, 0, width, height);
+
+                const cx = width / 2, cy = height / 2;
+                const proj = [];
+
+                for (let i = 0; i < particles.length; i++) {
+                    const p = particles[i];
+                    let x = p.bx, y = p.by, z = p.bz;
+
+                    if (!prefersReducedMotion) {
+                        x += Math.sin(t * p.speed + p.phaseX) * settings.bounceAmount * p.ampScale;
+                        y += Math.cos(t * p.speed * 0.8 + p.phaseY) * settings.bounceAmount * p.ampScale;
+                        z += Math.sin(t * p.speed * 0.6 + p.phaseZ) * settings.bounceAmount * 2.2 * p.ampScale;
+                    }
+
+                    // perspective: nodes further "back" (positive z) sit smaller/dimmer
+                    const scale = settings.focalLength / (settings.focalLength + z);
+                    let sx = cx + (x - cx) * scale;
+                    let sy = cy + (y - cy) * scale;
+
+                    // spring toward a push-away target when the pointer/finger is near
+                    let targetPushX = 0, targetPushY = 0;
+                    if (pointerX !== null && !prefersReducedMotion) {
+                        const dx = sx - pointerX;
+                        const dy = sy - pointerY;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < settings.mouseRadius && dist > 0.01) {
+                            const force = (1 - dist / settings.mouseRadius) * settings.mouseStrength;
+                            targetPushX = (dx / dist) * force;
+                            targetPushY = (dy / dist) * force;
+                        }
+                    }
+                    p.pushX += (targetPushX - p.pushX) * settings.easeFactor;
+                    p.pushY += (targetPushY - p.pushY) * settings.easeFactor;
+
+                    sx += p.pushX;
+                    sy += p.pushY;
+
+                    proj.push({ sx, sy, z, scale });
+                }
+
+                // connecting lines first, so dots sit visually on top
+                const maxDist = settings.connectDistance;
+                for (let i = 0; i < proj.length; i++) {
+                    for (let j = i + 1; j < proj.length; j++) {
+                        const dx = proj[i].sx - proj[j].sx;
+                        const dy = proj[i].sy - proj[j].sy;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < maxDist) {
+                            const avgZ = (proj[i].z + proj[j].z) / 2;
+                            const depthFactor = (avgZ / (settings.depthRange / 2) + 1) / 2;
+                            const opacity = (1 - dist / maxDist) * settings.lineOpacityMax * (0.3 + depthFactor * 0.7);
+                            ctx.strokeStyle = `rgba(${settings.lineColor}, ${opacity})`;
+                            ctx.lineWidth = 0.6;
+                            ctx.beginPath();
+                            ctx.moveTo(proj[i].sx, proj[i].sy);
+                            ctx.lineTo(proj[j].sx, proj[j].sy);
+                            ctx.stroke();
+                        }
+                    }
+                }
+
+                // dots, back-to-front so nearer ones overlap correctly
+                proj.sort((a, b) => a.z - b.z);
+                for (let i = 0; i < proj.length; i++) {
+                    const p = proj[i];
+                    const depthFactor = (p.z / (settings.depthRange / 2) + 1) / 2;
+                    const r = (1 + depthFactor * 1.6) * p.scale;
+                    const opacity = (0.4 + depthFactor * 0.6) * settings.dotOpacityMax;
+                    ctx.beginPath();
+                    ctx.fillStyle = `rgba(${settings.dotColor}, ${opacity})`;
+                    ctx.arc(p.sx, p.sy, r, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                requestAnimationFrame(draw);
+            }
+
+            window.addEventListener('resize', resize);
+            resize();
+            requestAnimationFrame(draw);
+        }
+
+        createNetworkField3D('heroNetworkCanvas', {
+            density: 8500,
+            minParticles: 80,
+            maxParticles: 230,
+            connectDistance: 135,
+            bounceAmount: 9,
+            mouseRadius: 160,
+            mouseStrength: 65,
+            dotOpacityMax: 1,
+            lineOpacityMax: 0.4
+        });
+
+        createNetworkField3D('footerNetworkCanvas', {
+            density: 11000,
+            minParticles: 40,
+            maxParticles: 130,
+            connectDistance: 120,
+            bounceAmount: 7,
+            mouseRadius: 130,
+            mouseStrength: 40,
+            dotOpacityMax: 0.5,
+            lineOpacityMax: 0.22
+        });
+    </script>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/447404833584" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-[150] w-16 h-16 rounded-full bg-[#25D366] flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
+<span class="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-40"></span>
+<svg class="relative w-8 h-8" viewBox="0 0 32 32" fill="#ffffff">
+<path d="M16.004 3C9.374 3 4 8.373 4 15.002c0 2.65.86 5.11 2.32 7.11L4 29l7.1-2.28a11.9 11.9 0 0 0 4.9 1.04h.004c6.63 0 12-5.372 12-12S22.63 3 16.004 3zm0 21.75a9.7 9.7 0 0 1-4.95-1.36l-.354-.21-4.21 1.35 1.37-4.1-.23-.37a9.75 9.75 0 1 1 8.374 4.69zm5.34-7.3c-.29-.145-1.71-.845-1.975-.94-.265-.096-.458-.145-.65.145-.19.29-.744.94-.912 1.134-.168.193-.336.217-.626.072-.29-.146-1.223-.451-2.33-1.437-.86-.767-1.44-1.715-1.61-2.005-.168-.29-.018-.446.127-.59.13-.13.29-.338.435-.507.145-.169.193-.29.29-.484.096-.193.048-.362-.024-.507-.072-.145-.65-1.566-.892-2.146-.235-.564-.474-.488-.65-.497l-.554-.01c-.193 0-.507.072-.773.362-.265.29-1.012.99-1.012 2.413s1.036 2.8 1.18 2.993c.145.193 2.037 3.11 4.936 4.363.69.298 1.228.476 1.647.61.692.22 1.322.19 1.82.115.555-.083 1.71-.7 1.952-1.375.242-.676.242-1.255.169-1.376-.073-.12-.266-.193-.556-.338z"/>
+</svg>
+</a>
+
+<!-- Exit Intent Popup -->
+<div id="exit-popup" class="fixed inset-0 z-[300] hidden items-center justify-center p-6">
+<div class="absolute inset-0 bg-primary/60 backdrop-blur-sm" id="exit-popup-bg"></div>
+<div class="relative bg-surface-light rounded-xl max-w-md w-full p-10 text-center opacity-0 scale-95 transition-all duration-300" id="exit-popup-panel">
+<button class="absolute top-5 right-5 w-9 h-9 rounded-full bg-surface-container flex items-center justify-center hover:bg-surface-container-high transition-colors" id="exit-popup-close">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+<div id="exit-popup-content">
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Wait. Before You Go.</h3>
+<p class="text-on-surface-variant mb-8">Get a completely free website audit and discover exactly what's holding your business back online. No strings attached.</p>
+<form id="exit-audit-form" class="space-y-4">
+<input type="email" id="exit-audit-email" required placeholder="Your email address" class="w-full px-5 py-3 rounded-full border border-outline-variant/40 focus:outline-none focus:border-primary text-on-surface"/>
+<button type="submit" class="w-full bg-primary text-on-primary px-8 py-3 rounded-full font-button text-button hover:scale-[1.02] transition-transform">Claim My Free Audit</button>
+</form>
+<button id="exit-popup-skip" class="mt-5 text-sm text-on-surface-variant underline hover:text-primary transition-colors">No thanks, I'll pass</button>
+</div>
+</div>
+</div>
+
+<script>
+(function () {
+    // Exit intent popup: shows once per page load when mouse leaves top of viewport
+    var popup = document.getElementById('exit-popup');
+    if (!popup) return;
+    var panel = document.getElementById('exit-popup-panel');
+    var closeBtn = document.getElementById('exit-popup-close');
+    var skipBtn = document.getElementById('exit-popup-skip');
+    var bg = document.getElementById('exit-popup-bg');
+    var form = document.getElementById('exit-audit-form');
+    var content = document.getElementById('exit-popup-content');
+
+    function openPopup() {
+        if (sessionStorage.getItem('exitPopupShown')) return;
+        try { sessionStorage.setItem('exitPopupShown', '1'); } catch (e) {}
+        popup.classList.remove('hidden');
+        popup.classList.add('flex');
+        requestAnimationFrame(function () {
+            panel.classList.remove('opacity-0', 'scale-95');
+            panel.classList.add('opacity-100', 'scale-100');
+        });
+    }
+    function closePopup() {
+        panel.classList.remove('opacity-100', 'scale-100');
+        panel.classList.add('opacity-0', 'scale-95');
+        setTimeout(function () {
+            popup.classList.add('hidden');
+            popup.classList.remove('flex');
+        }, 300);
+    }
+    document.addEventListener('mouseout', function (e) {
+        if (!e.relatedTarget && e.clientY <= 0) openPopup();
+    });
+    closeBtn.addEventListener('click', closePopup);
+    skipBtn.addEventListener('click', closePopup);
+    bg.addEventListener('click', closePopup);
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var emailInput = document.getElementById('exit-audit-email');
+        var submitBtn = form.querySelector('button[type="submit"]');
+        var email = emailInput.value.trim();
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        var auditFd = new FormData();
+        auditFd.append('email', email);
+        auditFd.append('_subject', 'Free Website Audit request from Solunex Tech website');
+        auditFd.append('_autoresponse', 'Thanks for requesting a free website audit from Solunex Tech! We\'ve received your request and our team will review your website and get back to you within 24 hours with your free audit report.');
+        auditFd.append('_captcha', 'false');
+
+        fetch('https://formsubmit.co/ajax/solunextech@gmail.com', {
+            method: 'POST',
+            headers: { 'Accept': 'application/json' },
+            body: auditFd
+        })
+            .then(function (res) {
+                if (!res.ok) throw new Error('FormSubmit error: ' + res.status);
+                return res.json();
+            })
+            .then(function () {
+                content.innerHTML = '<span class="material-symbols-outlined text-primary text-6xl mb-4" style="font-variation-settings: \'FILL\' 1;">check_circle</span><p class="font-headline-md text-headline-md text-primary">Thanks! We will be in touch shortly.</p>';
+                setTimeout(closePopup, 2200);
+            })
+            .catch(function () {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Claim My Free Audit';
+                window.open('https://wa.me/447404833584?text=' + encodeURIComponent('I would like a free website audit. My email: ' + email), '_blank');
+            });
+    });
+})();
+</script>
+
+
+<!-- Cookie Consent Banner -->
+<div id="cookie-consent" class="fixed bottom-0 inset-x-0 z-[250] hidden bg-primary text-on-primary p-6">
+<div class="max-w-[1280px] mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+<p class="text-sm text-on-primary-container">We use cookies to improve your experience and understand how visitors use our site. By continuing, you agree to our <a href="privacy-policy.html#cookies" class="underline text-on-primary">Privacy Policy</a>.</p>
+<div class="flex gap-3 shrink-0">
+<button id="cookie-accept" class="bg-surface-light text-primary px-6 py-2.5 rounded-full font-button text-sm hover:scale-105 transition-transform">Accept</button>
+</div>
+</div>
+</div>
+<script>
+(function () {
+    var banner = document.getElementById('cookie-consent');
+    if (!banner) return;
+    var acceptBtn = document.getElementById('cookie-accept');
+    var consented = false;
+    try { consented = !!localStorage.getItem('cookieConsent'); } catch (e) {}
+    if (!consented) {
+        banner.classList.remove('hidden');
+    }
+    acceptBtn.addEventListener('click', function () {
+        try { localStorage.setItem('cookieConsent', 'accepted'); } catch (e) {}
+        banner.classList.add('hidden');
+    });
+})();
+</script>
+
+</body></html>

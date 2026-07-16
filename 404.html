@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Page Not Found | Solunex Tech</title>
+<link rel="icon" type="image/png" href="assets/favicon.png"/>
+<meta content="The page you're looking for doesn't exist or has been moved." name="description"/>
+<meta name="robots" content="noindex, follow"/>
+<!-- Analytics Placeholders (add your tracking IDs when ready) -->
+<!-- Google Analytics 4: Add your GA4 Tracking ID here -->
+<!-- Meta Pixel: Add your Facebook Pixel ID here -->
+<!-- Google Tag Manager: Add your GTM Container ID here -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600&display=swap"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0&display=swap" rel="stylesheet"/>
+<style>
+/* Critical above-the-fold CSS (renders before Tailwind CDN compiles) */
+body{margin:0;font-family:'Manrope',system-ui,-apple-system,sans-serif;background:#faf9fe;color:#1a1c1f}
+header{background:rgba(250,249,254,0.8)}
+h1,h2,h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+</style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                "colors": {
+                    "primary": "#123768", "surface": "#faf9fe", "on-surface": "#1a1c1f",
+                    "on-surface-variant": "#43474f", "on-primary": "#ffffff", "primary-container": "#123768"
+                },
+                "borderRadius": {"full": "9999px"},
+                "fontFamily": {
+                    "headline-xl": ["Plus Jakarta Sans"], "body-lg": ["Manrope"],
+                    "button": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"]
+                }
+            },
+        },
+    }
+</script>
+<style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+    .gradient-404 {
+        background: linear-gradient(135deg, #123768 0%, #22D3EE 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    .orbit-ring {
+        position: absolute;
+        top: 50%; left: 50%;
+        border: 1.5px solid rgba(34, 211, 238, 0.35);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .orbit-ring.r1 { width: 340px; height: 340px; animation: spin 14s linear infinite; }
+    .orbit-ring.r2 { width: 430px; height: 430px; animation: spin-reverse 20s linear infinite; }
+    .orbit-ring.r3 { width: 520px; height: 520px; animation: spin 28s linear infinite; }
+    .orbit-dot {
+        position: absolute; width: 8px; height: 8px; border-radius: 50%;
+        background: #22D3EE; box-shadow: 0 0 12px rgba(34, 211, 238, 0.8);
+        top: -4px; left: 50%; transform: translateX(-50%);
+    }
+    @keyframes spin { from { transform: translate(-50%, -50%) rotate(0deg); } to { transform: translate(-50%, -50%) rotate(360deg); } }
+    @keyframes spin-reverse { from { transform: translate(-50%, -50%) rotate(360deg); } to { transform: translate(-50%, -50%) rotate(0deg); } }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden min-h-screen flex items-center justify-center px-6">
+
+<div class="relative flex items-center justify-center py-20">
+<div class="orbit-ring r1"><span class="orbit-dot"></span></div>
+<div class="orbit-ring r2"><span class="orbit-dot"></span></div>
+<div class="orbit-ring r3"><span class="orbit-dot"></span></div>
+
+<div class="relative z-10 max-w-lg w-full text-center px-6">
+<h1 class="gradient-404 font-headline-xl text-[140px] leading-none font-extrabold mb-6">404</h1>
+<h2 class="font-headline-lg text-[32px] text-primary mb-4">Page Not Found</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">The page you are looking for does not exist or has been moved. Let us help you find the right direction.</p>
+
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a href="index.html" class="bg-primary text-on-primary px-10 py-4 rounded-full font-button text-button hover:scale-105 transition-transform">Back to Home</a>
+<a href="services.html" class="border border-primary text-primary px-10 py-4 rounded-full font-button text-button hover:bg-primary/5 transition-all">View Services</a>
+</div>
+</div>
+</div>
+
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/447404833584" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-[150] w-16 h-16 rounded-full bg-[#25D366] flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
+<span class="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-40"></span>
+<svg class="relative w-8 h-8" viewBox="0 0 32 32" fill="#ffffff">
+<path d="M16.004 3C9.374 3 4 8.373 4 15.002c0 2.65.86 5.11 2.32 7.11L4 29l7.1-2.28a11.9 11.9 0 0 0 4.9 1.04h.004c6.63 0 12-5.372 12-12S22.63 3 16.004 3zm0 21.75a9.7 9.7 0 0 1-4.95-1.36l-.354-.21-4.21 1.35 1.37-4.1-.23-.37a9.75 9.75 0 1 1 8.374 4.69zm5.34-7.3c-.29-.145-1.71-.845-1.975-.94-.265-.096-.458-.145-.65.145-.19.29-.744.94-.912 1.134-.168.193-.336.217-.626.072-.29-.146-1.223-.451-2.33-1.437-.86-.767-1.44-1.715-1.61-2.005-.168-.29-.018-.446.127-.59.13-.13.29-.338.435-.507.145-.169.193-.29.29-.484.096-.193.048-.362-.024-.507-.072-.145-.65-1.566-.892-2.146-.235-.564-.474-.488-.65-.497l-.554-.01c-.193 0-.507.072-.773.362-.265.29-1.012.99-1.012 2.413s1.036 2.8 1.18 2.993c.145.193 2.037 3.11 4.936 4.363.69.298 1.228.476 1.647.61.692.22 1.322.19 1.82.115.555-.083 1.71-.7 1.952-1.375.242-.676.242-1.255.169-1.376-.073-.12-.266-.193-.556-.338z"/>
+</svg>
+</a>
+
+<!-- Exit Intent Popup -->
+<div id="exit-popup" class="fixed inset-0 z-[300] hidden items-center justify-center p-6">
+<div class="absolute inset-0 bg-primary/60 backdrop-blur-sm" id="exit-popup-bg"></div>
+<div class="relative bg-surface-light rounded-xl max-w-md w-full p-10 text-center opacity-0 scale-95 transition-all duration-300" id="exit-popup-panel">
+<button class="absolute top-5 right-5 w-9 h-9 rounded-full bg-surface-container flex items-center justify-center hover:bg-surface-container-high transition-colors" id="exit-popup-close">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+<div id="exit-popup-content">
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Wait. Before You Go.</h3>
+<p class="text-on-surface-variant mb-8">Get a completely free website audit and discover exactly what's holding your business back online. No strings attached.</p>
+<form id="exit-audit-form" class="space-y-4">
+<input type="email" id="exit-audit-email" required placeholder="Your email address" class="w-full px-5 py-3 rounded-full border border-outline-variant/40 focus:outline-none focus:border-primary text-on-surface"/>
+<button type="submit" class="w-full bg-primary text-on-primary px-8 py-3 rounded-full font-button text-button hover:scale-[1.02] transition-transform">Claim My Free Audit</button>
+</form>
+<button id="exit-popup-skip" class="mt-5 text-sm text-on-surface-variant underline hover:text-primary transition-colors">No thanks, I'll pass</button>
+</div>
+</div>
+</div>
+
+<script>
+(function () {
+    // Exit intent popup: shows once per page load when mouse leaves top of viewport
+    var popup = document.getElementById('exit-popup');
+    if (!popup) return;
+    var panel = document.getElementById('exit-popup-panel');
+    var closeBtn = document.getElementById('exit-popup-close');
+    var skipBtn = document.getElementById('exit-popup-skip');
+    var bg = document.getElementById('exit-popup-bg');
+    var form = document.getElementById('exit-audit-form');
+    var content = document.getElementById('exit-popup-content');
+
+    function openPopup() {
+        if (sessionStorage.getItem('exitPopupShown')) return;
+        try { sessionStorage.setItem('exitPopupShown', '1'); } catch (e) {}
+        popup.classList.remove('hidden');
+        popup.classList.add('flex');
+        requestAnimationFrame(function () {
+            panel.classList.remove('opacity-0', 'scale-95');
+            panel.classList.add('opacity-100', 'scale-100');
+        });
+    }
+    function closePopup() {
+        panel.classList.remove('opacity-100', 'scale-100');
+        panel.classList.add('opacity-0', 'scale-95');
+        setTimeout(function () {
+            popup.classList.add('hidden');
+            popup.classList.remove('flex');
+        }, 300);
+    }
+    document.addEventListener('mouseout', function (e) {
+        if (!e.relatedTarget && e.clientY <= 0) openPopup();
+    });
+    closeBtn.addEventListener('click', closePopup);
+    skipBtn.addEventListener('click', closePopup);
+    bg.addEventListener('click', closePopup);
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var emailInput = document.getElementById('exit-audit-email');
+        var submitBtn = form.querySelector('button[type="submit"]');
+        var email = emailInput.value.trim();
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        var auditFd = new FormData();
+        auditFd.append('email', email);
+        auditFd.append('_subject', 'Free Website Audit request from Solunex Tech website');
+        auditFd.append('_autoresponse', 'Thanks for requesting a free website audit from Solunex Tech! We\'ve received your request and our team will review your website and get back to you within 24 hours with your free audit report.');
+        auditFd.append('_captcha', 'false');
+
+        fetch('https://formsubmit.co/ajax/solunextech@gmail.com', {
+            method: 'POST',
+            headers: { 'Accept': 'application/json' },
+            body: auditFd
+        })
+            .then(function (res) {
+                if (!res.ok) throw new Error('FormSubmit error: ' + res.status);
+                return res.json();
+            })
+            .then(function () {
+                content.innerHTML = '<span class="material-symbols-outlined text-primary text-6xl mb-4" style="font-variation-settings: \'FILL\' 1;">check_circle</span><p class="font-headline-md text-headline-md text-primary">Thanks! We will be in touch shortly.</p>';
+                setTimeout(closePopup, 2200);
+            })
+            .catch(function () {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Claim My Free Audit';
+                window.open('https://wa.me/447404833584?text=' + encodeURIComponent('I would like a free website audit. My email: ' + email), '_blank');
+            });
+    });
+})();
+</script>
+
+
+<!-- Cookie Consent Banner -->
+<div id="cookie-consent" class="fixed bottom-0 inset-x-0 z-[250] hidden bg-primary text-on-primary p-6">
+<div class="max-w-[1280px] mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+<p class="text-sm text-on-primary-container">We use cookies to improve your experience and understand how visitors use our site. By continuing, you agree to our <a href="privacy-policy.html#cookies" class="underline text-on-primary">Privacy Policy</a>.</p>
+<div class="flex gap-3 shrink-0">
+<button id="cookie-accept" class="bg-surface-light text-primary px-6 py-2.5 rounded-full font-button text-sm hover:scale-105 transition-transform">Accept</button>
+</div>
+</div>
+</div>
+<script>
+(function () {
+    var banner = document.getElementById('cookie-consent');
+    if (!banner) return;
+    var acceptBtn = document.getElementById('cookie-accept');
+    var consented = false;
+    try { consented = !!localStorage.getItem('cookieConsent'); } catch (e) {}
+    if (!consented) {
+        banner.classList.remove('hidden');
+    }
+    acceptBtn.addEventListener('click', function () {
+        try { localStorage.setItem('cookieConsent', 'accepted'); } catch (e) {}
+        banner.classList.add('hidden');
+    });
+})();
+</script>
+
+</body></html>
